@@ -1,0 +1,44 @@
+{
+  "name": "raemarketingserviceswebste",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "start": "next start",
+    "dev:next": "next dev",
+    "build:next": "next build",
+    "preview": "vite preview",
+    "dev:api": "wrangler pages dev dist --ip 127.0.0.1 --port 8788",
+    "check": "tsc -p tsconfig.check.json",
+    "test": "node scripts/check-access.mjs",
+    "deploy": "python scripts/deploy.py"
+  },
+  "dependencies": {
+    "@clerk/backend": "^3.22.0",
+    "@clerk/react": "^6.17.5",
+    "canvas-confetti": "^1.9.4",
+    "clsx": "^2.1.1",
+    "framer-motion": "^13.4.2",
+    "lucide-react": "^1.52.0",
+    "next": "16.3.6",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "react-hook-form": "^7.88.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261004.1",
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@vitejs/plugin-react": "^6.1.1",
+    "autoprefixer": "^10.6.1",
+    "tailwindcss": "^4",
+    "tailwindcss-v3": "npm:tailwindcss@^3.4.19",
+    "typescript": "^5",
+    "vite": "^8.3.2",
+    "wrangler": "^4.147.0"
+  },
+  "type": "module"
+}

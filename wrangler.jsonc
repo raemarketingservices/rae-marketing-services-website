@@ -1,0 +1,27 @@
+{
+  "name": "rae-marketing-services",
+  "pages_build_output_dir": "dist",
+  "compatibility_date": "2026-10-04",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "rae-apps",
+      "database_id": "1f9b4978-7c61-41e6-89d3-22ac56863f30",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "FILES",
+      "bucket_name": "rae-apps-files"
+    }
+  ],
+  "vars": {
+    "APP_URL": "https://raemarketingservices.com",
+    "CLERK_PUBLISHABLE_KEY": "pk_test_YWRhcHRpbmctZ2F0b3ItMTc1MS5jbGVyay5hY2NvdW50cy5kZXYk",
+    "RESEND_FROM": "RAE Apps <acceso@raemarketingservices.com>"
+  }
+}
